@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xmlns:context="http://www.springframework.org/schema/context"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+                               http://www.springframework.org/schema/beans/spring-beans.xsd
+                               http://www.springframework.org/schema/context
+                               http://www.springframework.org/schema/context/spring-context.xsd">
+
+	<!--<bean id="stud" class="package Training_files.Student">
+         <property name="age" value="37"/>
+         <constructor-arg index="0" value="37"/>
+    </bean>-->
+    
+    
+	<!--<bean id="sedet" class="Training_files.sedet" primary="true" />
+	<bean id="cohert" class="Training_files.javaSelinium" />
+
+
+	<bean id="training" class="Training_files.Training" autowire="byName">
+		<property name="cohert" ref="javaSelinium" />
+		</bean>
+		
+		
+	<bean id="training" class="Training_files.Training" autowire="byType">
+		<property name="cohert" ref="javaSelinium" />
+		</bean>
+		
+
+<bean id="training" class="Training_files.Training" autowire="constructor">
+		<property name="cohert" ref="javaSelinium" />
+		</bean>
+ In Id place we have to use the object of the class like for Sedet it is sedet.-->
+ 
+ <context:component-scan base-package="Training_files"/>
+
+</beans>
